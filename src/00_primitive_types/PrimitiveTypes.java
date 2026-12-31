@@ -22,6 +22,28 @@ public class PrimitiveTypes {
         var v = 1;
         // v = true; // err
 
+        int i3 = s;
+
+        char c2 = 100;
+        // System.out.println(c2);
+
+        double d2 = i3;
+        // System.out.println(d2);
+
+        d2 = l;
+
+        b = (byte) i3;
+
+        byte b2 = (byte) 100000;
+        // System.out.println(b2);
+
+        long number = 499_999_999_000_000_001L;
+        double converted = (double) number;
+        // System.out.println(number - (long) converted);
+
+        Integer i4 = 1;
+
+        int i5 = i4;
     }
 
 }
